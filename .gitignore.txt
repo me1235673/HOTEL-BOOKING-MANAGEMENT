@@ -1,0 +1,17 @@
+# Node (frontend)
+node_modules
+build
+dist
+
+# Java/Spring Boot (backend)
+target
+*.log
+
+# OS/system
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode
+.idea
+*.iml
